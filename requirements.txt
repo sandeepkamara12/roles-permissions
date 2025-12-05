@@ -1,0 +1,13 @@
+verify user account in email, path should need to check
+need to check api to get routes but not admin routes
+Do we need to delete permission then do we need to remove it from userpermissions too?
+
+Users: Password for all the users is: Admin@1234!
+1.  admin@gmail.com
+2.  user@gmail.com
+3.  editor@gmail.com
+4.  subadmin@gmail.com
+
+posts
+roles
+permissions

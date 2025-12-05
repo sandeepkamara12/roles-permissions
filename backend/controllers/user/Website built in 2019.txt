@@ -1,0 +1,134 @@
+Website built in 2019
+Frontend: 15 Pages (30,000)
+
+1. Splash Screen                1 Page
+2. Music                        1 Page
+3. Distribution                 1 Page
+4. About Us                     1 Page
+5. 404                          1 Page
+6. Search                       1 Page
+7. Privacy Policy               1 Page
+8. Team                         1 Page
+9. Production:                  3 Page(s)
+    1. Films
+    2. Short Films
+    3. Web Series
+10. Events                       2 Page(s)
+    1.Concert
+    2. Contest
+11. Contact Us                   2 Page(s)    
+    1. Reach Us
+    2. Talent Hunt          
+
+Total Pages                     15 Page(s)
+
+Features Need to add:
+Animations, Cross Browser Compatibility, Mobile Friendly, User Friendly, Subscribe to newsletter, Modal to show video, Optmization
+
+Required Paid:
+Domain, Hosting,
+
+Optional:
+Google Map (Both available Paid/Unpaid), SEO, animated svg icons
+
+Backend (30,000)
+1. Production
+    1. Film :
+        Title
+        Released date
+        Stars Cast
+        Directed By
+        Image
+        Url for video
+        Search film
+        Pagination
+        Recent Offical Teasers
+
+    2. Short Films
+        Title
+        Released date
+        Stars Cast
+        Directed By
+        Image
+        Url for video
+        Search short film
+        Pagination
+        Recent Offical Teasers
+
+    3. Web Series
+        Title
+        Released date
+        Stars Cast
+        Directed By
+        Image
+        Url for video
+        Search short film
+        Pagination
+        Recent Web Series
+2. Music
+    Title
+    Released date
+    Stars Cast
+    Directed By
+    Image
+    Url for video
+    Search short film
+    Pagination
+    Recent Web Series
+
+3. Distribution
+    Title
+    Released date
+    Stars Cast
+    Directed By
+    Image
+    Url for video
+    Search short film
+    Pagination
+    Recent Web Series
+
+4. Events   
+    1. Concert
+        Title
+        Date
+        Image
+        Url for video
+        Search Concert
+        Pagination
+        Recent Web Series
+        Stars Cast          (Not Included Yet)
+        Directed By         (Not Included Yet)
+
+    2. Contest
+        1. Upcoming Contests
+            Image
+            Video Url
+        2. Winners
+            Winner Name
+            Winner Image
+            Announced Date
+            Contest Name
+            Winner Prize
+
+5. Contact Us   
+    Emails
+    Address
+    Map
+
+6. Talent Hunt
+    Form
+
+7. About Us
+    About Content
+    Services 
+    Team
+        Name
+        Designation
+        Image
+        Description
+
+8. Privacy
+
+Graphic Design (25,000)
+
+Technologies: React JS, Node JS, Mongo DB (Database)
